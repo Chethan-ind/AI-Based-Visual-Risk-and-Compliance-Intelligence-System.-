@@ -210,12 +210,12 @@ def create_default_admin():
         admin.is_admin = True
         db.session.add(admin)
         db.session.commit()
-        print("✅ Default admin user created:")
+        print("Default admin user created:")
         print("   Username: admin")
         print("   Password: admin123")
         print("   Please change your password after first login.")
     else:
-        print("✅ Admin user already exists.")
+        print("Admin user already exists.")
 
 # ------------------------- Routes -------------------------
 @login_manager.user_loader
